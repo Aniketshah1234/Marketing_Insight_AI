@@ -1,0 +1,3 @@
+2026-06-30 13:03:31.527 Uvicorn server started on 0.0.0.0:8501
+2026-06-30 13:03:31.890 Did not auto detect external IP.
+Please go to https://docs.streamlit.io/ for debugging hints.

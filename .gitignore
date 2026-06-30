@@ -1,0 +1,10 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+.streamlit/secrets.toml
+models/*.joblib
+reports/*.pdf
+data/*.duckdb
+.pytest_cache/
+
